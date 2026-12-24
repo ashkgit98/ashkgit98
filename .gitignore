@@ -1,0 +1,13 @@
+# Local configuration and credentials
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.dev.vars
+.dev.vars.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
