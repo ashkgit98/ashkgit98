@@ -1,38 +1,48 @@
-# ashkgit98
+<p align="center">
+<picture>
+  <source media="(max-width: 640px)" srcset="previews/banner-compact.jpg">
+  <img src="previews/banner.jpg" width="100%" alt="ashkgit98 — Designer and front-end developer">
+</picture>
+</p>
 
-**Designer & front-end developer** working with typography, motion and real-time 3D.
-
-I design interfaces in Figma, build scenes in Blender and bring them together in the browser. I’m especially interested in how a simple gesture can tell a story, from steering a jet with a pointer to spinning a can with a swipe.
+I design and build **interactive websites**. My favourite moment is when someone realises they can steer the jet or spin the can.
 
 ## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://fluxgrid-agency.shekrex47.workers.dev/"><img src="previews/fluxgrid.jpg" width="100%" alt="FluxGrid Studio — a neon wireframe jet flying behind bold green and white lettering"></a>
+      <a href="https://fluxgrid-agency.shekrex47.workers.dev/"><img width="100%" src="previews/fluxgrid.jpg" alt="FluxGrid Studio — neon wireframe jet behind bold typography"></a>
       <h3>FluxGrid Studio</h3>
-      <p>A creative studio portfolio built around a flight sequence. Scroll from the neon grid into the showreel, then explore five projects through expanding video cards.</p>
-      <p><sub>React Three Fiber · TypeScript · GSAP</sub></p>
+      <p><sub>STUDIO PORTFOLIO</sub></p>
+      <p>I built the jet’s geometry in TypeScript. Scroll to the reel and the 3D scene pauses for video playback.</p>
+      <p><code>React Three Fiber</code> <code>GSAP</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://snubbs-3d-redesign.shekrex47.workers.dev/"><img src="previews/snubbs.jpg" width="100%" alt="Snubbs — a red Watermelon Mint can surrounded by fruit in the flavour selector"></a>
+      <a href="https://snubbs-3d-redesign.shekrex47.workers.dev/"><img width="100%" src="previews/snubbs.jpg" alt="Snubbs — a red Watermelon Mint can surrounded by floating fruit"></a>
       <h3>Snubbs Protein Soda</h3>
-      <p>A product page redesign inspired by a late-night drinks fridge. Drag the can to spin it, compare three flavours and play a fruit-slicing game in the footer.</p>
-      <p><sub>Blender · Three.js · GSAP</sub></p>
+      <p><sub>PRODUCT PAGE REDESIGN</sub></p>
+      <p>I rendered the fridge in Blender. Spin the can and switch flavours to see the label change under the droplets.</p>
+      <p><code>Three.js</code> <code>GSAP</code></p>
     </td>
   </tr>
   <tr>
-    <td><a href="https://fluxgrid-agency.shekrex47.workers.dev/"><strong>Visit FluxGrid Studio ↗</strong></a></td>
+    <td><a href="https://fluxgrid-agency.shekrex47.workers.dev/"><strong>Visit FluxGrid ↗</strong></a></td>
     <td><a href="https://snubbs-3d-redesign.shekrex47.workers.dev/"><strong>Visit Snubbs ↗</strong></a></td>
   </tr>
 </table>
 
-## Behind the interactions
+## Creative toolkit
 
-**FluxGrid · Rendering on scroll**
+<p align="center">
+<picture>
+  <source media="(max-width: 640px)" srcset="previews/tools-compact.svg">
+  <img src="previews/tools.svg" width="100%" alt="Figma, Blender, TypeScript, React, Three.js and GSAP">
+</picture>
+</p>
 
-I built the jet’s geometry in TypeScript and tied its flight to the page scroll. When the showreel enters view, the 3D scene stops rendering so the browser can focus on video playback.
-
-**Snubbs · One can, three labels**
-
-In the [flavour selector](https://snubbs-3d-redesign.shekrex47.workers.dev/#flavour), I change the artwork on a single 3D can. Watch the droplets as the label turns. Each one stays in place on the metal.
+<p align="center">
+  <a href="https://github.com/ashkgit98?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ashkgit98/ashkgit98">Profile source</a> &nbsp;·&nbsp;
+  <a href="https://snubbs-3d-redesign.shekrex47.workers.dev/#footer">Fruit game ↗</a>
+</p>
