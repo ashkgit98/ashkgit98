@@ -20,15 +20,15 @@ I design and build **interactive websites**. My favourite moment is when someone
     </td>
     <td width="50%" valign="top">
       <a href="https://snubbs-3d-redesign.shekrex47.workers.dev/"><img width="100%" src="previews/snubbs.jpg" alt="Snubbs — a red Watermelon Mint can surrounded by floating fruit"></a>
-      <h3>Snubbs Protein Soda</h3>
-      <p><sub>PRODUCT PAGE REDESIGN</sub></p>
-      <p>I rendered the fridge in Blender. Spin the can and switch flavours to see the label change under the droplets.</p>
+      <h3>Snubbs</h3>
+      <p><sub>PROTEIN SODA REDESIGN</sub></p>
+      <p>I rendered the fridge in Blender. Switch flavours and the label changes beneath the droplets.</p>
       <p><code>Three.js</code> <code>GSAP</code></p>
     </td>
   </tr>
   <tr>
-    <td><a href="https://fluxgrid-agency.shekrex47.workers.dev/"><strong>Visit FluxGrid ↗</strong></a></td>
-    <td><a href="https://snubbs-3d-redesign.shekrex47.workers.dev/"><strong>Visit Snubbs ↗</strong></a></td>
+    <td><a href="https://fluxgrid-agency.shekrex47.workers.dev/"><strong>Visit FluxGrid →</strong></a></td>
+    <td><a href="https://snubbs-3d-redesign.shekrex47.workers.dev/"><strong>Visit Snubbs →</strong></a></td>
   </tr>
 </table>
 
@@ -44,5 +44,5 @@ I design and build **interactive websites**. My favourite moment is when someone
 <p align="center">
   <a href="https://github.com/ashkgit98?tab=repositories">Repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/ashkgit98/ashkgit98">Profile source</a> &nbsp;·&nbsp;
-  <a href="https://snubbs-3d-redesign.shekrex47.workers.dev/#footer">Fruit game ↗</a>
+  <a href="https://snubbs-3d-redesign.shekrex47.workers.dev/#footer">Fruit game →</a>
 </p>
