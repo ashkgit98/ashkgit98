@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 640px)" srcset="previews/banner-compact.jpg">
-  <img src="previews/banner.jpg" width="100%" alt="ashkgit98 — Designer and front-end developer">
+  <img src="previews/banner.jpg" width="100%" alt="abhishek — Designer and front-end developer">
 </picture>
 </p>
 
