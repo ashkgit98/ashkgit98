@@ -1,4 +1,4 @@
-# Hi, I’m Abhishek
+# ashkgit98
 
 I’m a **designer and front-end developer** building interactive websites. I work with typography, motion and real-time 3D, from the first layout in Figma to the way a scene responds to a swipe.
 
